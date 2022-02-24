@@ -1,0 +1,17 @@
+{
+  "extends": ["stylelint-config-neat"],
+  "rules": {
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": ["global"]
+      }
+    ],
+    "value-keyword-case": [
+      "lower",
+      {
+        "ignoreProperties": ["$font-family-sans-serif", "$headings-font-family"]
+      }
+    ]
+  }
+}

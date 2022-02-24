@@ -1,0 +1,45 @@
+@use "../../styles/bootstrap";
+@use "../../styles/variables";
+
+.back-to-top-button-arrow {
+  font-family: var(--bs-font-sans-serif);
+}
+
+.back-to-top-button-text {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.back-to-top-button {
+  @include bootstrap.font-size(1.125rem);
+  @include bootstrap.padding(0.75rem 1.25rem);
+
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity variables.$transition-duration-out variables.$timing-function,
+    visibility variables.$transition-duration-out variables.$timing-function;
+
+  &:hover {
+    & .back-to-top-button-text {
+      text-decoration: underline;
+    }
+  }
+
+  @include bootstrap.media-breakpoint-up(xl) {
+    position: sticky;
+    right: 0.25rem;
+    bottom: 0.25rem;
+    display: flex;
+  }
+}
+
+.back-to-top-button-visible {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity variables.$transition-duration-in variables.$timing-function,
+    visibility variables.$transition-duration-in variables.$timing-function;
+}

@@ -1,0 +1,148 @@
+@use "../../styles/variables";
+@use "../../styles/bootstrap";
+@use "../../styles/mixins";
+
+.card {
+  @include bootstrap.border-radius(bootstrap.$card-border-radius);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: bootstrap.$card-height;
+  word-wrap: break-word;
+  background-color: bootstrap.$card-bg;
+  background-clip: border-box;
+}
+
+.row {
+  @include mixins.make-row;
+
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
+}
+
+.thumbnail {
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.make-col(8);
+  }
+}
+
+.img {
+  @include bootstrap.img-fluid;
+
+  width: 100%;
+  height: 100%;
+  transition: variables.$img-scale-transition-out;
+  will-change: transform;
+}
+
+.thumbnail-link {
+  @include bootstrap.border-top-start-radius(bootstrap.$card-border-radius);
+  @include bootstrap.border-top-end-radius(bootstrap.$card-border-radius);
+
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  isolation: isolate;
+
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.border-bottom-start-radius(
+      bootstrap.$card-border-radius
+    );
+    @include bootstrap.border-top-end-radius(0);
+  }
+
+  &:focus-visible {
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+
+  &:hover,
+  &:focus-visible {
+    & .img {
+      transition: variables.$img-scale-transition-in;
+      transform: scale(1.05);
+
+      @media (prefers-reduced-motion: reduce) {
+        transform: none;
+      }
+    }
+  }
+}
+
+.caption {
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.make-col(4);
+  }
+
+  display: flex;
+  align-items: center;
+}
+
+.body {
+  @include bootstrap.padding(bootstrap.$card-spacer-y bootstrap.$card-spacer-x);
+
+  flex: 1 1 auto;
+  color: bootstrap.$card-color;
+}
+
+.title {
+  @include bootstrap.margin-top(bootstrap.$card-title-spacer-y);
+  @include bootstrap.margin-bottom(bootstrap.$card-title-spacer-y);
+  @include bootstrap.font-size(1.5rem);
+
+  font-family: var(--bs-font-sans-serif);
+  font-style: normal;
+  line-height: normal;
+}
+
+.title-link {
+  @include bootstrap.padding(0.25rem);
+  @include bootstrap.border-radius(0.25rem);
+
+  display: inline-block;
+  text-decoration: none;
+
+  &:hover .title {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+}
+
+.text {
+  @include bootstrap.padding(0.25rem);
+  @include bootstrap.margin-bottom(4.5rem);
+}
+
+.link {
+  @include bootstrap.padding(0.25rem);
+  @include bootstrap.border-radius(0.25rem);
+
+  font-family: bootstrap.$headings-font-family;
+  font-style: italic;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover .link-text {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+}
+
+.link-wrapper {
+  display: flex;
+  justify-content: flex-end;
+
+  @include bootstrap.media-breakpoint-up(md) {
+    justify-content: flex-start;
+  }
+}

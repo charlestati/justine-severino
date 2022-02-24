@@ -1,0 +1,170 @@
+@use "../../styles/variables";
+@use "../../styles/bootstrap";
+@use "../../styles/mixins";
+
+.footer {
+  color: var(--bs-primary);
+  background-color: var(--bs-body-bg);
+}
+
+.container {
+  @include mixins.make-container;
+}
+
+.row {
+  @include mixins.make-row;
+  @include bootstrap.margin-bottom(2rem);
+
+  flex-direction: column;
+  align-items: center;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    flex-direction: row;
+  }
+}
+
+.logo-wrapper {
+  @include bootstrap.make-col;
+
+  display: none;
+  justify-content: flex-start;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    display: flex;
+  }
+}
+
+.logo {
+  width: auto;
+  max-height: 7.5rem;
+}
+
+.social-links {
+  @include bootstrap.make-col;
+  @include bootstrap.margin-bottom(2rem);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    margin-bottom: 0;
+  }
+}
+
+.social-link {
+  @include bootstrap.padding(0.25rem);
+  @include bootstrap.border-radius(0.25rem);
+
+  display: inline-block;
+
+  &:focus-visible {
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+
+  // stylelint-disable-next-line selector-max-type
+  & path {
+    fill: var(--bs-body-color);
+  }
+}
+
+.back-to-top-wrapper {
+  @include bootstrap.make-col;
+
+  display: flex;
+  justify-content: center;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    justify-content: flex-end;
+  }
+}
+
+.back-to-top {
+  @include bootstrap.margin-bottom(2rem);
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    margin-bottom: 0;
+  }
+
+  &.sm-only {
+    @include bootstrap.media-breakpoint-up(sm) {
+      display: none;
+    }
+  }
+
+  &.md-only {
+    @include bootstrap.media-breakpoint-up(md) {
+      display: none;
+    }
+  }
+
+  &.lg-only {
+    @include bootstrap.media-breakpoint-up(lg) {
+      display: none;
+    }
+  }
+
+  &.xl-only {
+    @include bootstrap.media-breakpoint-up(xl) {
+      display: none;
+    }
+  }
+
+  &.xxl-only {
+    @include bootstrap.media-breakpoint-up(xxl) {
+      display: none;
+    }
+  }
+}
+
+.back-to-top-button-arrow {
+  font-family: var(--bs-font-sans-serif);
+}
+
+.back-to-top-button-text {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.back-to-top-button {
+  @include bootstrap.font-size(1.125rem);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &:hover {
+    & .back-to-top-button-text {
+      text-decoration: underline;
+    }
+  }
+}
+
+.copyright-row {
+  @include mixins.make-row;
+}
+
+.copyright-col {
+  flex: 1 0 0;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    //transform: translateY(2.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.copyright {
+  @include bootstrap.font-size(0.75rem);
+
+  text-align: center;
+  text-transform: uppercase;
+  animation: slideUp 800ms variables.$timing-function 50ms;
+}

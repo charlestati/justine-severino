@@ -1,0 +1,55 @@
+@use "../../styles/variables";
+@use "../../styles/bootstrap";
+
+.img-wrapper {
+  @include bootstrap.margin-bottom(0.625rem);
+  @include bootstrap.border-radius(1.5rem);
+
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.img {
+  transition: variables.$img-scale-transition-out;
+  will-change: transform;
+}
+
+.title {
+  @include bootstrap.margin-bottom(0);
+  @include bootstrap.font-size(1.125rem);
+
+  font-family: var(--bs-font-sans-serif);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.project {
+  text-align: center;
+  text-decoration: none;
+
+  &:focus-visible {
+    outline: 0;
+
+    & .img-wrapper {
+      box-shadow: bootstrap.$btn-focus-box-shadow;
+    }
+  }
+
+  &:hover,
+  &:focus-visible {
+    @media (prefers-reduced-motion: reduce) {
+      .title {
+        text-decoration: underline;
+      }
+    }
+
+    & .img {
+      transition: variables.$img-scale-transition-in;
+      transform: scale(1.1);
+
+      @media (prefers-reduced-motion: reduce) {
+        transform: none;
+      }
+    }
+  }
+}

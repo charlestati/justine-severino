@@ -1,0 +1,160 @@
+@use "sass:color";
+@use "../../styles/bootstrap";
+
+.btn {
+  @include bootstrap.button-size(0.75rem, 1.8rem, 0.875rem, 1.8rem);
+  @include bootstrap.transition(bootstrap.$btn-transition);
+
+  display: inline-block;
+  vertical-align: middle;
+  font-family: Lora, bootstrap.$btn-font-family;
+  line-height: bootstrap.$btn-line-height;
+  color: bootstrap.$body-color;
+  text-align: center;
+  white-space: bootstrap.$btn-white-space;
+  text-decoration: none;
+  background-color: transparent;
+  border: bootstrap.$btn-border-width solid transparent;
+  cursor: pointer;
+  user-select: none;
+
+  &:hover {
+    color: bootstrap.$body-color;
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+
+  &:disabled {
+    opacity: bootstrap.$btn-disabled-opacity;
+    pointer-events: none;
+  }
+}
+
+.primary {
+  $background: bootstrap.$primary;
+  $border: bootstrap.$primary;
+  $color: bootstrap.$white;
+  $background-hover: bootstrap.shade-color(
+    $background,
+    bootstrap.$btn-hover-bg-shade-amount
+  );
+  $border-hover: bootstrap.shade-color(
+    $border,
+    bootstrap.$btn-hover-border-shade-amount
+  );
+  $color-hover: bootstrap.color-contrast($background-hover);
+  $background-active: bootstrap.shade-color(
+    $background,
+    bootstrap.$btn-active-bg-shade-amount
+  );
+  $border-active: bootstrap.shade-color(
+    $border,
+    bootstrap.$btn-active-border-shade-amount
+  );
+  $color-active: bootstrap.color-contrast($background-active);
+
+  @include bootstrap.gradient-bg($background);
+
+  font-style: italic;
+  font-weight: 700;
+  color: $color;
+  border-color: $border;
+
+  &:hover,
+  &:focus-visible {
+    color: $color-hover;
+    background-color: $background-hover;
+    border-color: $border-hover;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 bootstrap.$btn-focus-width
+      rgba(color.mix($color, $border, 15%), 0.5);
+  }
+
+  &:active {
+    color: $color-active;
+    background-color: $background-active;
+    border-color: $border-active;
+
+    &:focus-visible {
+      box-shadow: 0 0 0 bootstrap.$btn-focus-width
+        rgba(color.mix($color, $border, 15%), 0.5);
+    }
+  }
+}
+
+.outline-primary {
+  $color: bootstrap.$primary;
+  $border: $color;
+
+  $background-hover: bootstrap.shade-color(
+    $color,
+    bootstrap.$btn-hover-bg-shade-amount
+  );
+  $color-hover: bootstrap.color-contrast($background-hover);
+  $border-hover: bootstrap.shade-color(
+    $border,
+    bootstrap.$btn-hover-border-shade-amount
+  );
+
+  $background-active: bootstrap.shade-color(
+    $color,
+    bootstrap.$btn-active-bg-shade-amount
+  );
+  $color-active: bootstrap.color-contrast($background-active);
+  $border-active: bootstrap.shade-color(
+    $border,
+    bootstrap.$btn-active-border-shade-amount
+  );
+
+  font-style: italic;
+  font-weight: 700;
+  color: $color;
+  border-color: $color;
+
+  &:hover,
+  &:focus-visible {
+    color: $color-hover;
+    background-color: $background-hover;
+    border-color: $border-hover;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 bootstrap.$btn-focus-width
+      rgba($color, 0.5);
+  }
+
+  &:active {
+    color: $color-active;
+    background-color: $background-active;
+    border-color: $border-active;
+
+    &:focus-visible {
+      box-shadow: 0 0 0 bootstrap.$btn-focus-width
+        rgba($color, 0.5);
+    }
+  }
+}
+
+.link {
+  font-weight: bootstrap.$font-weight-normal;
+  color: bootstrap.$btn-link-color;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    color: bootstrap.$btn-link-hover-color;
+  }
+}
+
+.large {
+  @include bootstrap.button-size(1rem, 2.375rem, 1rem, 2.375rem);
+
+  font-family: var(--bs-font-sans-serif);
+  font-weight: 500;
+}

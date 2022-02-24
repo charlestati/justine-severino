@@ -1,0 +1,22 @@
+@use "../../styles/bootstrap";
+
+.slider-wrapper {
+  @include bootstrap.margin-bottom(3rem);
+
+  display: flex;
+}
+
+.slider {
+  max-width: calc(100% - 10rem);
+}
+
+.arrow {
+  @include bootstrap.font-size(2.25rem);
+  @include bootstrap.margin(0.25rem);
+
+  width: 5rem;
+  padding-right: 0.25rem;
+  padding-left: 0.25rem;
+  font-family: var(--bs-font-sans-serif);
+  font-weight: 700;
+}

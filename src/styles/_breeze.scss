@@ -1,0 +1,66 @@
+@use "sass:math";
+
+$default-duration: 800ms;
+
+[data-breeze] {
+  transition-timing-function: cubic-bezier(0.0, 0.0, 0.2, 1);
+  transition-duration: $default-duration;
+}
+
+$delays: (
+  1: 50,
+  2: 80,
+  3: 130,
+  4: 210,
+  5: 340,
+);
+
+@each $delay, $value in $delays {
+  [data-breeze][data-breeze-delay='#{$delay}'] {
+    transition-delay: #{$value}ms;
+  }
+}
+
+$durations: (
+  long: $default-duration + 200ms,
+  short: math.max($default-duration - 200ms, 0ms),
+);
+
+@each $duration, $value in $durations {
+  [data-breeze][data-breeze-duration='#{$duration}'] {
+    transition-duration: $value;
+  }
+}
+
+[data-breeze='fade'] {
+  opacity: 0;
+  transition-property: opacity;
+  will-change: opacity;
+}
+
+[data-breeze='fade'].breeze-in {
+  opacity: 1;
+}
+
+[data-breeze='slide-up'] {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transform: translateY(max(10%, 2.5rem));
+  will-change: opacity, transform;
+}
+
+[data-breeze='slide-up'].breeze-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+  [data-breeze='fade'] {
+    opacity: 1;
+  }
+
+  [data-breeze='slide-up'] {
+    opacity: 1;
+    transform: none;
+  }
+}

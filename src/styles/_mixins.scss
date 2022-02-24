@@ -1,0 +1,26 @@
+@use "./bootstrap";
+
+@mixin make-container($size: null) {
+  @include bootstrap.make-container;
+
+  $extend-breakpoint: true;
+
+  @each $breakpoint, $container-max-width in bootstrap.$container-max-widths {
+    @if ($extend-breakpoint) {
+      @include bootstrap.media-breakpoint-up($breakpoint) {
+        max-width: $container-max-width;
+      }
+      @if ($breakpoint == $size) {
+        $extend-breakpoint: false;
+      }
+    }
+  }
+}
+
+@mixin make-row() {
+  @include bootstrap.make-row;
+
+  > * {
+    @include bootstrap.make-col-ready;
+  }
+}

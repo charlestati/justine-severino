@@ -1,0 +1,9 @@
+@use "../../styles/bootstrap";
+
+.paragraph {
+  text-align: center;
+}
+
+.title {
+  @include bootstrap.margin-bottom(1rem);
+}

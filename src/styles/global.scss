@@ -1,0 +1,15 @@
+@use "sass:math";
+@import "./reboot";
+@import "./breeze";
+
+:root {
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+
+  @media (prefers-color-scheme: dark) {
+    --bs-body-bg: #202020;
+    --bs-body-color: #ffffff;
+    --card-bg: #191919;
+    --input-bg: #191919;
+  }
+}

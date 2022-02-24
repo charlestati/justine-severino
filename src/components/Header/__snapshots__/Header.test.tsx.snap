@@ -1,0 +1,39 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Header renders correctly 1`] = `
+<header>
+  <div>
+    <div>
+      <div>
+        <a
+          href="/"
+        >
+          <test-file-stub />
+          <h1>
+            Site Title
+          </h1>
+        </a>
+      </div>
+      <div>
+        <button
+          className=""
+          onClick={[Function]}
+          size="normal"
+          type="button"
+          variant="outline-primary"
+        >
+          about me
+        </button>
+        <a
+          className=""
+          href="/contact/"
+          size="normal"
+          variant="primary"
+        >
+          get in touch
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+`;

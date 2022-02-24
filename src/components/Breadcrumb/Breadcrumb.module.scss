@@ -1,0 +1,57 @@
+@use "../../styles/bootstrap";
+
+.breadcrumb {
+  @include bootstrap.border-radius(bootstrap.$breadcrumb-border-radius);
+  @include bootstrap.font-size(bootstrap.$breadcrumb-font-size);
+  @include bootstrap.padding-left(0);
+
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: bootstrap.$breadcrumb-margin-bottom;
+  font-family: bootstrap.$headings-font-family;
+  font-size: 0.75rem;
+  font-weight: 500;
+  list-style: none;
+  background-color: bootstrap.$breadcrumb-bg;
+}
+
+.breadcrumb-item {
+  text-transform: lowercase;
+
+  & + .breadcrumb-item {
+    padding-left: bootstrap.$breadcrumb-item-padding-x;
+
+    &::before {
+      float: left;
+      padding-right: bootstrap.$breadcrumb-item-padding-x;
+      color: bootstrap.$breadcrumb-divider-color;
+      content: "→";
+    }
+  }
+
+  &.active {
+    font-weight: 700;
+    color: bootstrap.$breadcrumb-active-color;
+
+    &::before {
+      font-weight: 500;
+    }
+  }
+}
+
+.breadcrumb-link {
+  @include bootstrap.padding(0.5rem 0.25rem);
+
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    @include bootstrap.border-radius(0.25rem);
+
+    box-shadow: bootstrap.$btn-focus-box-shadow;
+    outline: 0;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "gatsby-plugin-modal-routing",
+  "version": "2.0.0",
+  "description": "Gatsby plugin to enable routing of modal pages",
+  "main": "index.js",
+  "dependencies": {
+    "lodash": "4.17.21",
+    "prop-types": "15.8.1",
+    "react": "17.0.2",
+    "react-modal": "3.14.4"
+  },
+  "devDependencies": {
+    "@types/react": "17.0.39"
+  }
+}

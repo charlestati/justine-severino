@@ -1,0 +1,88 @@
+@use "../../styles/bootstrap";
+@use "../../styles/mixins";
+
+.jumbotron {
+  @include bootstrap.padding-top(3rem);
+  @include bootstrap.padding-bottom(3rem);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100vh - 4.25rem);
+}
+
+.container {
+  @include mixins.make-container(xl);
+
+  padding-right: var(--bs-gutter-x, 1rem);
+  padding-left: var(--bs-gutter-x, 1rem);
+}
+
+.row {
+  @include mixins.make-row;
+
+  align-items: center;
+}
+
+.logo-wrapper {
+  @include bootstrap.media-breakpoint-up(sm) {
+    @include bootstrap.make-col(4);
+  }
+
+  @include bootstrap.media-breakpoint-up(lg) {
+    @include bootstrap.make-col(6);
+  }
+
+  @include bootstrap.media-breakpoint-up(xl) {
+    @include bootstrap.make-col(5);
+  }
+
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  @include bootstrap.margin-bottom(2rem);
+
+  max-width: 100%;
+  height: auto;
+  max-height: 17rem;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    @include bootstrap.margin-bottom(0);
+
+    max-height: none;
+  }
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    @include bootstrap.rfs(17.5rem, width);
+  }
+}
+
+.text-wrapper {
+  @include bootstrap.media-breakpoint-up(sm) {
+    @include bootstrap.make-col(7);
+    @include bootstrap.make-col-offset(1);
+  }
+
+  @include bootstrap.media-breakpoint-up(lg) {
+    @include bootstrap.make-col(6);
+    @include bootstrap.make-col-offset(0);
+  }
+
+  text-align: center;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    text-align: left;
+  }
+}
+
+.headline {
+  @include bootstrap.margin-bottom(2.25rem);
+
+  text-transform: lowercase;
+}
+
+.intro {
+  @include bootstrap.font-size(1.125rem);
+}

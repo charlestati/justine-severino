@@ -1,0 +1,34 @@
+@use "../../styles/bootstrap";
+@use "../../styles/mixins";
+
+.section {
+  @include mixins.make-container(xl);
+  @include bootstrap.padding(5.5rem 0);
+
+  text-align: center;
+}
+
+.container {
+  @include mixins.make-container(lg);
+
+  /* stylelint-disable selector-nested-pattern, selector-max-type */
+  :global {
+    h2 {
+      @include bootstrap.margin-bottom(5.5rem);
+      @include bootstrap.font-size(2rem);
+
+      font-family: var(--bs-font-sans-serif);
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    p {
+      @include bootstrap.font-size(1rem);
+
+      font-family: var(--bs-font-sans-serif);
+      font-style: normal;
+      font-weight: 400;
+    }
+  }
+  /* stylelint-enable selector-nested-pattern, selector-max-type */
+}

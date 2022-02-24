@@ -1,0 +1,105 @@
+@use "../styles/bootstrap";
+@use "../styles/variables";
+@use "../styles/mixins";
+
+.container {
+  @include mixins.make-container(lg);
+}
+
+.back-button {
+  @include bootstrap.margin-top(0.25rem);
+  @include bootstrap.font-size(1.125rem);
+
+  &:hover .back-button-text {
+    text-decoration: underline;
+  }
+}
+
+.back-button-arrow {
+  font-family: var(--bs-font-sans-serif);
+}
+
+.contact {
+  @include mixins.make-container(md);
+  @include bootstrap.margin-bottom(3rem);
+}
+
+.intro {
+  @include bootstrap.padding(1.25rem);
+
+  text-align: center;
+}
+
+.intro-text {
+  @include bootstrap.margin-bottom(0);
+}
+
+.success {
+  visibility: hidden;
+  color: bootstrap.$green;
+  opacity: 0;
+  text-align: center;
+  transition: opacity 200ms variables.$timing-function,
+    visibility 200ms variables.$timing-function;
+
+  &.visible {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+.form-row {
+  @include bootstrap.margin-bottom(1.25rem);
+}
+
+.form-control {
+  @include bootstrap.border-radius(bootstrap.$input-border-radius, 0);
+  @include bootstrap.transition(bootstrap.$input-transition);
+  @include bootstrap.font-size(bootstrap.$input-font-size);
+
+  display: block;
+  width: 100%;
+  padding: bootstrap.$input-padding-y bootstrap.$input-padding-x;
+  font-family: bootstrap.$input-font-family;
+  font-weight: bootstrap.$input-font-weight;
+  line-height: bootstrap.$input-line-height;
+  color: bootstrap.$input-color;
+  background-color: bootstrap.$input-bg;
+  background-clip: padding-box;
+  border: bootstrap.$input-border-width solid bootstrap.$input-border-color;
+  appearance: none;
+
+  &:focus {
+    color: bootstrap.$input-focus-color;
+    background-color: bootstrap.$input-focus-bg;
+    border-color: bootstrap.$input-focus-border-color;
+    outline: 0;
+  }
+
+  &::placeholder {
+    color: bootstrap.$input-placeholder-color;
+    opacity: 1;
+  }
+}
+
+.form-text {
+  @include bootstrap.font-size(bootstrap.$form-text-font-size);
+
+  margin-top: bootstrap.$form-text-margin-top;
+  font-style: bootstrap.$form-text-font-style;
+  font-weight: bootstrap.$form-text-font-weight;
+  color: bootstrap.$form-text-color;
+}
+
+.message-row {
+  @include bootstrap.margin-bottom(3rem);
+}
+
+.submit-row {
+  text-align: center;
+}
+
+.submit-button {
+  @include bootstrap.padding-left(3rem);
+  @include bootstrap.padding-right(3rem);
+}

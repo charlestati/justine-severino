@@ -1,0 +1,64 @@
+@use "../../styles/bootstrap";
+@use "../../styles/variables";
+@use "../../styles/mixins";
+
+.footer {
+  @include mixins.make-container;
+  @include bootstrap.padding-top(5.5rem);
+  @include bootstrap.margin-bottom(3.75rem);
+
+  text-align: center;
+}
+
+.container {
+  @include mixins.make-container(md);
+  @include bootstrap.margin-bottom(8rem);
+}
+
+.title {
+  @include bootstrap.margin-bottom(2.5rem);
+  @include bootstrap.font-size(2rem);
+
+  font-family: var(--bs-font-sans-serif);
+  font-style: normal;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.contact-me {
+  @include bootstrap.margin-bottom(2.25rem);
+
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.font-size(1rem);
+  }
+}
+
+.created-on {
+  @include bootstrap.padding(2.75rem 4.25rem);
+  @include bootstrap.border-radius(1.5rem);
+  @include bootstrap.margin-bottom(4.25rem);
+
+  display: inline-block;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.created-on-title {
+  @include bootstrap.margin-bottom(2.5rem);
+  @include bootstrap.font-size(1.125rem);
+
+  font-family: var(--bs-font-sans-serif);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.created-on-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.125rem;
+}
+
+.created-on-icon {
+  max-width: 5.5rem;
+  user-select: none;
+}

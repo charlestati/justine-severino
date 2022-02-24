@@ -1,0 +1,149 @@
+@use "sass:math";
+@use "../styles/bootstrap";
+@use "../styles/mixins";
+
+.jumbotron {
+  @include bootstrap.margin-bottom(5.5rem);
+}
+
+.paragraph {
+  @include mixins.make-container(lg);
+  @include bootstrap.margin-bottom(5.5rem);
+}
+
+.anchor {
+  scroll-margin-top: 5.75rem;
+}
+
+.featured {
+  @include mixins.make-container(lg);
+  @include bootstrap.margin-bottom(2.125rem);
+}
+
+.featured-title {
+  @include bootstrap.margin-bottom(2rem);
+}
+
+.projects {
+  @include mixins.make-container(lg);
+  @include bootstrap.margin-bottom(5.5rem);
+}
+
+.projects-group {
+  @include bootstrap.margin-bottom(1rem);
+}
+
+.project-list-title {
+  @include bootstrap.margin-bottom(2.125rem);
+}
+
+.project-list {
+  @include mixins.make-row;
+
+  @include bootstrap.media-breakpoint-up(xs) {
+    @include bootstrap.row-cols(1);
+  }
+
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.row-cols(3);
+  }
+
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 1rem;
+}
+
+.project {
+  @include bootstrap.margin-bottom(1rem);
+}
+
+.about-me-wrapper {
+  @include mixins.make-container(lg);
+  @include bootstrap.margin-bottom(5.5rem);
+}
+
+.about-me-title {
+  @include bootstrap.margin-bottom(1.5rem);
+
+  text-align: center;
+}
+
+.about-me {
+  @include mixins.make-row;
+}
+
+.col-left {
+  text-align: center;
+
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.make-col(4);
+
+    text-align: inherit;
+  }
+}
+
+.col-right {
+  @include bootstrap.media-breakpoint-up(md) {
+    @include bootstrap.make-col(8);
+  }
+}
+
+.profile-picture {
+  @include bootstrap.margin-bottom(6rem);
+}
+
+.download-button {
+  @include bootstrap.margin-bottom(3rem);
+
+  @include bootstrap.media-breakpoint-up(lg) {
+    @include bootstrap.font-size(1.125rem);
+  }
+}
+
+.introduction {
+  @include mixins.make-row;
+  @include bootstrap.padding-bottom(2rem);
+
+  text-align: center;
+
+  @include bootstrap.media-breakpoint-up(md) {
+    text-align: inherit;
+  }
+}
+
+.experiences-wrapper {
+  @include mixins.make-row;
+}
+
+.row {
+  @include mixins.make-container;
+}
+
+.experiences-col {
+  @include bootstrap.media-breakpoint-up(lg) {
+    @include bootstrap.make-col(9);
+
+    margin-left: math.percentage(math.div(3, 12));
+  }
+}
+
+.experiences {
+  @include mixins.make-row;
+
+  color: var(--bs-primary);
+}
+
+.experience-title {
+  @include bootstrap.margin-bottom(1rem);
+
+  text-align: center;
+}
+
+.experience-duration {
+  @include bootstrap.make-col(4);
+
+  text-align: right;
+}
+
+.experience-name {
+  @include bootstrap.make-col(8);
+}
