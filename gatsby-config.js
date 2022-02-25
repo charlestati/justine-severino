@@ -65,7 +65,12 @@ module.exports = {
         icon: "src/media/icon.png",
       },
     },
-    "gatsby-plugin-offline",
+    {
+      resolve: "gatsby-plugin-offline",
+      options: {
+        precachePages: ["/contact/", "/project/*"],
+      },
+    },
     {
       resolve: "gatsby-plugin-sass",
       options: {
