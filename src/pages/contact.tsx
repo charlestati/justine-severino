@@ -22,6 +22,14 @@ function Contact(): JSX.Element {
       <Head
         meta={[
           {
+            name: "og:image",
+            content: socialCard,
+          },
+          {
+            name: "og:image:alt",
+            content: "Logo of Justine Severino",
+          },
+          {
             name: "twitter:image",
             content: socialCard,
           },

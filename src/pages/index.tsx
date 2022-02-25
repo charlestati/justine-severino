@@ -88,6 +88,14 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
         description={data.meta.siteMetadata.description}
         meta={[
           {
+            name: "og:image",
+            content: socialCard,
+          },
+          {
+            name: "og:image:alt",
+            content: "Logo of Justine Severino",
+          },
+          {
             name: "twitter:image",
             content: socialCard,
           },

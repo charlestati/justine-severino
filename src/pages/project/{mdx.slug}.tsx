@@ -7,7 +7,7 @@ import { IGatsbyImageData, getSrc } from "gatsby-plugin-image";
 import { ModalRoutingContext } from "../../../plugins/gatsby-plugin-modal-routing";
 import { getCategoryName } from "../index";
 import Layout from "../../components/Layout/Layout";
-import Head from "../../components/Head/Head";
+import Head, { Meta } from "../../components/Head/Head";
 import Breadcrumb from "../../components/Breadcrumb/Breadcrumb";
 import Paragraph from "../../components/Paragraph/Paragraph";
 import Slider from "../../components/Slider/Slider";
@@ -56,16 +56,23 @@ function Project({ data }: PageProps<QueryTypes>): JSX.Element {
   } else if (data.project.frontmatter.thumbnail) {
     thumbnail = getSrc(data.project.frontmatter.thumbnail.childImageSharp);
   }
-  const meta = [
-    {
-      name: "twitter:image:alt",
-      content: data.project.frontmatter.title,
-    },
-  ];
+  const meta: Meta = [];
   if (thumbnail) {
+    meta.push({
+      name: "og:image",
+      content: thumbnail,
+    });
+    meta.push({
+      name: "og:image:alt",
+      content: data.project.frontmatter.title,
+    });
     meta.push({
       name: "twitter:image",
       content: thumbnail,
+    });
+    meta.push({
+      name: "twitter:image:alt",
+      content: data.project.frontmatter.title,
     });
   }
   return (

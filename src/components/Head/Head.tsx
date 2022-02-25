@@ -2,7 +2,7 @@ import * as React from "react";
 import { Helmet } from "react-helmet";
 import { useStaticQuery, graphql } from "gatsby";
 
-type Meta = ConcatArray<
+export type Meta = Array<
   | {
       content: string;
       name: string;
