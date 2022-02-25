@@ -11,7 +11,7 @@ import Featured from "../components/Featured/Featured";
 import Project from "../components/Project/Project";
 import Paragraph from "../components/Paragraph/Paragraph";
 import Button from "../components/Button/Button";
-import socialCard from "../media/card.png";
+import socialBanner from "../media/banner.png";
 import resume from "../media/Resume-JustineSeverino.pdf";
 
 import * as styles from "./index.module.scss";
@@ -89,7 +89,7 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
         meta={[
           {
             name: "og:image",
-            content: socialCard,
+            content: socialBanner,
           },
           {
             name: "og:image:alt",
@@ -97,7 +97,7 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
           },
           {
             name: "twitter:image",
-            content: socialCard,
+            content: socialBanner,
           },
           {
             name: "twitter:image:alt",

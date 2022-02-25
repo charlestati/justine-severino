@@ -5,7 +5,7 @@ import { navigate } from "gatsby";
 import Layout from "../components/Layout/Layout";
 import Head from "../components/Head/Head";
 import Button from "../components/Button/Button";
-import socialCard from "../media/card.png";
+import socialBanner from "../media/banner.png";
 
 import * as styles from "./contact.module.scss";
 
@@ -23,7 +23,7 @@ function Contact(): JSX.Element {
         meta={[
           {
             name: "og:image",
-            content: socialCard,
+            content: socialBanner,
           },
           {
             name: "og:image:alt",
@@ -31,7 +31,7 @@ function Contact(): JSX.Element {
           },
           {
             name: "twitter:image",
-            content: socialCard,
+            content: socialBanner,
           },
           {
             name: "twitter:image:alt",
