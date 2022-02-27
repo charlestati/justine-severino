@@ -30,6 +30,12 @@ $btn-hover-border-shade-amount: 10%;
 $btn-active-bg-shade-amount: 15%;
 $btn-active-border-shade-amount: 15%;
 
+$btn-close-color: #ffffff;
+$btn-close-padding-x: 0.5rem;
+$btn-close-opacity: 1;
+$btn-close-hover-opacity: 0.75;
+$btn-close-focus-opacity: 0.5;
+
 $transition-duration-in: 600ms;
 $transition-duration-out: 450ms;
 $timing-function: cubic-bezier(0.4, 0, 0.2, 1);

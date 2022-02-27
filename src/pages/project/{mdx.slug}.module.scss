@@ -46,13 +46,65 @@
   @include mixins.make-container(xl);
 }
 
-.article {
+.container-sm {
   @include bootstrap.media-breakpoint-up(sm) {
     @include mixins.make-container(xl);
   }
+}
 
+.article {
   // stylelint-disable-next-line selector-max-type
   & p { // How to remove margin before footer?
     @include bootstrap.margin-bottom(0);
   }
+}
+
+.close-wrapper {
+  position: fixed;
+  top: 0;
+  right: 0;
+  padding: 0.25rem;
+  margin-left: auto;
+}
+
+.close {
+  @include bootstrap.border-radius();
+
+  display: block;
+  width: bootstrap.$btn-close-width;
+  height: bootstrap.$btn-close-height;
+  padding: bootstrap.$btn-close-padding-y bootstrap.$btn-close-padding-x;
+  color: bootstrap.$btn-close-color;
+  opacity: bootstrap.$btn-close-opacity;
+  background: transparent bootstrap.escape-svg(bootstrap.$btn-close-bg) center / bootstrap.$btn-close-width auto no-repeat;
+  border: 0;
+  box-sizing: content-box;
+  transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    color: bootstrap.$btn-close-color;
+    opacity: bootstrap.$btn-close-hover-opacity;
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    opacity: bootstrap.$btn-close-focus-opacity;
+    box-shadow: bootstrap.$btn-close-focus-shadow;
+    outline: 0;
+  }
+}
+
+.modal {
+  /* stylelint-disable selector-nested-pattern */
+  :global {
+    [data-breeze='fade'] {
+      opacity: 1;
+    }
+
+    [data-breeze='slide-up'] {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  /* stylelint-enable selector-nested-pattern */
 }

@@ -1,6 +1,88 @@
 @use "sass:math";
 @use "../styles/bootstrap";
+@use "../styles/variables";
 @use "../styles/mixins";
+
+/* stylelint-disable selector-max-type, selector-nested-pattern, selector-no-qualifying-type */
+:global {
+  body.modal-open {
+    overflow: hidden;
+  }
+
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: bootstrap.$zindex-modal;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, bootstrap.$modal-backdrop-opacity);
+    outline: 0;
+    transition-timing-function: variables.$timing-function;
+    transition-duration: 250ms;
+    transition-property: visibility, opacity;
+
+    &.ReactModal__Overlay--before-close {
+      visibility: hidden;
+      opacity: 0;
+    }
+
+    &.ReactModal__Overlay--after-open {
+      visibility: visible;
+      opacity: 1;
+      transition-duration: 300ms;
+    }
+  }
+
+  .modal-dialog {
+    @include bootstrap.transition(bootstrap.$modal-transition);
+
+    position: relative;
+    width: auto;
+    margin: bootstrap.$modal-dialog-margin;
+    pointer-events: none;
+    transform: bootstrap.$modal-fade-transform;
+
+    &.ReactModal__Content--after-open {
+      transform: bootstrap.$modal-show-transform;
+    }
+  }
+
+  .modal-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    color: bootstrap.$modal-content-color;
+    pointer-events: auto;
+    background-color: bootstrap.$modal-content-bg;
+    background-clip: padding-box;
+    outline: 0;
+  }
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    .modal-dialog {
+      max-width: bootstrap.$modal-md;
+      margin: bootstrap.$modal-dialog-margin-y-sm-up auto;
+    }
+  }
+
+  @include bootstrap.media-breakpoint-up(lg) {
+    .modal-xl {
+      max-width: bootstrap.$modal-lg;
+    }
+  }
+
+  @include bootstrap.media-breakpoint-up(xl) {
+    .modal-xl { max-width: bootstrap.$modal-xl; }
+  }
+}
+/* stylelint-enable selector-max-type, selector-nested-pattern, selector-no-qualifying-type */
 
 .jumbotron {
   @include bootstrap.margin-bottom(5.5rem);

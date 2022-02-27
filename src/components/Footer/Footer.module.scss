@@ -3,6 +3,8 @@
 @use "../../styles/mixins";
 
 .footer {
+  @include bootstrap.margin-top(3.75rem);
+
   color: var(--bs-primary);
   background-color: var(--bs-body-bg);
 }

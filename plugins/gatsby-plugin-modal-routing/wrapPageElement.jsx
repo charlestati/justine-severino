@@ -1,14 +1,16 @@
 // eslint-disable-next-line import/no-extraneous-dependencies
-const { navigate } = require("gatsby");
+const { navigate, PageProps } = require("gatsby");
 const React = require("react");
 const Modal = require("react-modal");
 const { useState, useEffect, useMemo } = require("react");
 const PropTypes = require("prop-types");
 const ModalRoutingContext = require("./ModalRoutingContext");
 
+/* global __BASE_PATH__, __PATH_PREFIX__ */
+
 const withoutPrefix = (path) => {
   const prefix =
-    typeof __BASE_PATH__ !== `undefined` ? __BASE_PATH__ : __PATH_PREFIX__;
+    typeof __BASE_PATH__ !== "undefined" ? __BASE_PATH__ : __PATH_PREFIX__;
   return path.slice(prefix ? prefix.length : 0);
 };
 
@@ -128,23 +130,19 @@ function WrapPageElement(props) {
 }
 
 const pageRessourcesTypes = PropTypes.shape({
-  page: { path: PropTypes.string },
+  page: PropTypes.shape({ path: PropTypes.string }),
   component: PropTypes.node,
 });
 
 WrapPageElement.propTypes = {
-  pageResources: pageRessourcesTypes.isRequired,
-  location: {
-    pathname: PropTypes.string,
-    state: { openInModal: PropTypes.bool },
-  }.isRequired,
+  ...PageProps,
   modalProps: PropTypes.shape({
     pageRessources: pageRessourcesTypes,
   }).isRequired,
 };
 
-const wrapPageElement = ({ element, props }, opts) => {
-  const { modalProps } = opts;
+const wrapPageElement = ({ element, props }, options) => {
+  const { modalProps } = options;
   return (
     // eslint-disable-next-line react/jsx-props-no-spreading
     <WrapPageElement {...props} modalProps={modalProps}>

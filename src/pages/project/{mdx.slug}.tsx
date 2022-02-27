@@ -1,5 +1,5 @@
 import * as React from "react";
-import { graphql, PageProps } from "gatsby";
+import { graphql, Link, PageProps } from "gatsby";
 import { MDXRenderer } from "gatsby-plugin-mdx";
 import { IGatsbyImageData, getSrc } from "gatsby-plugin-image";
 
@@ -77,13 +77,18 @@ function Project({ data }: PageProps<QueryTypes>): JSX.Element {
   }
   return (
     <ModalRoutingContext.Consumer>
-      {({ isModal }): JSX.Element => {
+      {({ isModal, closesTo }): JSX.Element => {
         return isModal ? (
-          <article className={styles.article}>
-            <MDXRenderer style={{ marginBottom: 0 }}>
-              {data.project.body}
-            </MDXRenderer>
-          </article>
+          <div className="modal-content">
+            <div className={styles.closeWrapper}>
+              <Link aria-label="Close" className={styles.close} to={closesTo} />
+            </div>
+            <article className={[styles.modal, styles.article].join(" ")}>
+              <MDXRenderer style={{ marginBottom: 0 }}>
+                {data.project.body}
+              </MDXRenderer>
+            </article>
+          </div>
         ) : (
           <Layout floatingBackToTopButton>
             <Head
@@ -111,7 +116,7 @@ function Project({ data }: PageProps<QueryTypes>): JSX.Element {
                 ]}
               />
             </div>
-            <article className={styles.article}>
+            <article className={[styles.containerSm, styles.article].join(" ")}>
               <MDXRenderer style={{ marginBottom: 0 }}>
                 {data.project.body}
               </MDXRenderer>

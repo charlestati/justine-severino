@@ -85,5 +85,16 @@ module.exports = {
         },
       },
     },
+    {
+      resolve: "gatsby-plugin-modal-routing",
+      options: {
+        modalProps: {
+          className: "modal-dialog modal-xl",
+          overlayClassName: "modal",
+          bodyOpenClassName: "modal-open",
+          closeTimeoutMS: 250,
+        },
+      },
+    },
   ],
 };

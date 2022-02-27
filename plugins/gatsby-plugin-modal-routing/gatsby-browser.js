@@ -8,8 +8,8 @@ module.exports = {
   },
   wrapPageElement,
   shouldUpdateScroll: ({ routerProps: { location } }) => {
-    const isModal = location.state.openInModal;
-    const preventUpdateScroll = location.state.noScroll;
+    const isModal = location.state?.openInModal;
+    const preventUpdateScroll = location.state?.noScroll;
     return !isModal && !preventUpdateScroll;
   },
 };
