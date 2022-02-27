@@ -130,6 +130,25 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
             work contain confidential information.
           </p>
         </Paragraph>
+        <div className={styles.anchorButtons}>
+          {projects.map((category) => {
+            return (
+              <Button
+                className={styles.anchorButton}
+                data-breeze="slide-up"
+                onClick={(): void => {
+                  document.getElementById(category.fieldValue)?.scrollIntoView({
+                    behavior: "smooth",
+                  });
+                }}
+                type="button"
+                variant="outline-primary"
+              >
+                {getCategoryName(category.fieldValue)}
+              </Button>
+            );
+          })}
+        </div>
       </section>
       <section className={styles.featured}>
         <h2 className={styles.featuredTitle} data-breeze="slide-up">

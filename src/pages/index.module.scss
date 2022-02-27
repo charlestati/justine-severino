@@ -11,6 +11,16 @@
   @include bootstrap.margin-bottom(5.5rem);
 }
 
+.anchor-buttons {
+  @include bootstrap.margin-top(2rem);
+
+  text-align: center;
+}
+
+.anchor-button {
+  @include bootstrap.margin(0.5rem);
+}
+
 .anchor {
   scroll-margin-top: 5.75rem;
 }
