@@ -262,13 +262,13 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
                     data-breeze="slide-up"
                     data-breeze-delay="3"
                   >
-                    <dt className={styles.experienceDuration}>10 years</dt>
+                    <dt className={styles.experienceDuration}>9 years</dt>
                     <dd className={styles.experienceName}>as a designer</dd>
                     <dt className={styles.experienceDuration}>5 years</dt>
                     <dd className={styles.experienceName}>
                       working in Baker McKenzie
                     </dd>
-                    <dt className={styles.experienceDuration}>5 years</dt>
+                    <dt className={styles.experienceDuration}>4 years</dt>
                     <dd className={styles.experienceName}>
                       freelancing for brands
                     </dd>
