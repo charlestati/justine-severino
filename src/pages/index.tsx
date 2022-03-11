@@ -133,6 +133,7 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
           {projects.map((category) => {
             return (
               <Button
+                key={category.fieldValue}
                 className={styles.anchorButton}
                 data-breeze="slide-up"
                 onClick={(): void => {
