@@ -12,7 +12,6 @@ import Project from "../components/Project/Project";
 import Paragraph from "../components/Paragraph/Paragraph";
 import Button from "../components/Button/Button";
 import socialBanner from "../media/banner.png";
-import resume from "../media/Resume-JustineSeverino.pdf";
 
 import * as styles from "./index.module.scss";
 
@@ -222,7 +221,7 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
               data-breeze="slide-up"
               data-breeze-delay="4"
               download="Resume-JustineSeverino.pdf"
-              href={resume}
+              href="/Resume_JustineSeverino.pdf"
               variant="outline-primary"
             >
               download my full resume
