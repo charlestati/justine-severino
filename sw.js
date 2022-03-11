@@ -27,20 +27,20 @@ workbox.core.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-86d80bd9e57eefc81de7.js"
+    "url": "webpack-runtime-2a94ae33ba1f677573ce.js"
   },
   {
-    "url": "styles.696b3ac10c48e41b9479.css"
+    "url": "styles.7617a69718be6cef954c.css"
   },
   {
     "url": "framework-49078ba86a3c9544f26b.js"
   },
   {
-    "url": "app-bb9cec993e84dd8cd9ea.js"
+    "url": "app-54aacb9b85b360b409ca.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "a6672960f1532219ca50786f7045744a"
+    "revision": "fd1abe7cef9f1059b5d8fdaa78d35913"
   },
   {
     "url": "component---cache-caches-gatsby-plugin-offline-app-shell-js-a290275a73a258e14833.js"
@@ -71,10 +71,10 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "b126921bdfa1a8fac5267be60b477dbc"
+    "revision": "d902ada2c4ebd874298b8b6e049c26c6"
   },
   {
-    "url": "component---src-pages-project-mdx-slug-tsx-9a71afcaa83894b9f57e.js"
+    "url": "component---src-pages-project-mdx-slug-tsx-e10a35f0f6229fa154cd.js"
   },
   {
     "url": "page-data/project/a-la-mode/page-data.json",
@@ -284,7 +284,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/app-bb9cec993e84dd8cd9ea.js`))) {
+  if (!resources || !(await caches.match(`/app-54aacb9b85b360b409ca.js`))) {
     return await fetch(event.request)
   }
 
