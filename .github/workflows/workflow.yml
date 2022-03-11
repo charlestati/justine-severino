@@ -28,6 +28,7 @@ jobs:
       - name: Install and Build 🔧
         run: |
           npm ci
+          (cd plugins/gatsby-plugin-modal-routing/ && npm ci)
           npm run build
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4.2.5
