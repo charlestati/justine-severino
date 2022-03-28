@@ -53,6 +53,8 @@
 }
 
 .article {
+  @include bootstrap.margin-bottom(3.75rem);
+
   // stylelint-disable-next-line selector-max-type
   & p { // How to remove margin before footer?
     @include bootstrap.margin-bottom(0);
