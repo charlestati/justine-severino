@@ -1,2 +1,0 @@
-"use strict";(self.webpackChunkjustineseverino=self.webpackChunkjustineseverino||[]).push([[218],{4632:function(e,t,n){n.r(t),n.d(t,{default:function(){return a}});var u=n(7294),l=n(2966),r=n(9379);var a=function(){return u.createElement(l.Z,null,u.createElement(r.Z,{title:"404: Not found"}),u.createElement("div",{className:"_404-module--container--tVehg"},u.createElement("h1",null,"404: Not Found"),u.createElement("p",null,"You just hit a route that doesn't exist…")))}}}]);
-//# sourceMappingURL=component---src-pages-404-tsx-661b6fe63f2ce2e29595.js.map
