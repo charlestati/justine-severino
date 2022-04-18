@@ -83,13 +83,17 @@
 }
 
 .theme-switcher {
-  display: flex;
+  display: none;
+  align-items: center;
+
+  @include bootstrap.media-breakpoint-up(sm) {
+    display: flex;
+  }
 }
 
 .toggle-label {
   display: flex;
-  justify-content: center;
-  max-width: 2rem;
+  max-width: 1.5rem;
   margin-right: 0.5rem;
   margin-left: 0.5rem;
 
