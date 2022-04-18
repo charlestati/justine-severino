@@ -1,9 +1,11 @@
 import * as React from "react";
 import { Link } from "gatsby";
 import { useLocation } from "@reach/router";
-
-import Logo from "../Logo/Logo.svg";
 import Button from "../Button/Button";
+import DarkModeSwitch from "../Switch/DarkModeSwitch";
+import Logo from "../Logo/Logo.svg";
+import Sun from "./sun.svg";
+import Moon from "./moon.svg";
 
 import * as styles from "./Header.module.scss";
 
@@ -63,6 +65,17 @@ function Header({
                 get in touch
               </Button>
             )}
+            <div className={styles.themeSwitcher}>
+              {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
+              <label className={styles.toggleLabel} htmlFor="theme-switcher">
+                <Sun />
+              </label>
+              <DarkModeSwitch id="theme-switcher" />
+              {/* eslint-disable-next-line jsx-a11y/label-has-associated-control */}
+              <label className={styles.toggleLabel} htmlFor="theme-switcher">
+                <Moon />
+              </label>
+            </div>
           </div>
         </div>
       </div>

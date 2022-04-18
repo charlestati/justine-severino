@@ -13,6 +13,9 @@
   word-wrap: break-word;
   background-color: bootstrap.$card-bg;
   background-clip: border-box;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 250ms;
+  transition-property: color, background-color;
 }
 
 .row {

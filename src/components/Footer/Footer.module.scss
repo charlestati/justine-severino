@@ -7,6 +7,9 @@
 
   color: var(--bs-primary);
   background-color: var(--bs-body-bg);
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 250ms;
+  transition-property: background-color;
 }
 
 .container {
@@ -59,15 +62,14 @@
   @include bootstrap.border-radius(0.25rem);
 
   display: inline-block;
+  color: var(--bs-body-color);
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 250ms;
+  transition-property: color;
 
   &:focus-visible {
     box-shadow: bootstrap.$btn-focus-box-shadow;
     outline: 0;
-  }
-
-  // stylelint-disable-next-line selector-max-type
-  & path {
-    fill: var(--bs-body-color);
   }
 }
 

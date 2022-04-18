@@ -6,10 +6,16 @@
   --card-bg: #ffffff;
   --input-bg: #ffffff;
 
-  @media (prefers-color-scheme: dark) {
-    --bs-body-bg: #202020;
-    --bs-body-color: #ffffff;
-    --card-bg: #191919;
-    --input-bg: #191919;
+  & .body {
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 250ms;
+    transition-property: color, background-color;
+
+    &.dark {
+      --bs-body-bg: #202020;
+      --bs-body-color: #ffffff;
+      --card-bg: #191919;
+      --input-bg: #191919;
+    }
   }
 }

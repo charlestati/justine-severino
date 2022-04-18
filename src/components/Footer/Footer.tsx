@@ -1,10 +1,10 @@
 import * as React from "react";
+import Button from "../Button/Button";
 import Logo from "../Logo/Logo.svg";
-import Instagram from "./Instagram.svg";
-import LinkedIn from "./LinkedIn.svg";
+import Instagram from "./instagram.svg";
+import LinkedIn from "./linked-in.svg";
 
 import * as styles from "./Footer.module.scss";
-import Button from "../Button/Button";
 
 interface FooterProps {
   hideBackToTop?: boolean;

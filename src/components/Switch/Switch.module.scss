@@ -1,0 +1,72 @@
+@use "../../styles/bootstrap";
+
+$width: 5em;
+$height: 2.875em;
+$padding: 0.4em;
+$knob-size: $height - $padding * 2;
+$transition-duration: 250ms;
+$background-color: #dfddd2;
+$knob-color: #ffffff;
+$active-background-color: bootstrap.$primary;
+$active-knob-color: #ffffff;
+$timing-function: ease;
+
+.toggle {
+  position: relative;
+  width: $width;
+  height: $height;
+  touch-action: pan-x;
+  background-color: $background-color;
+  border-radius: $height;
+  appearance: none;
+  cursor: pointer;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition-timing-function: $timing-function;
+    transition-duration: $transition-duration;
+    transition-property: background-color, box-shadow;
+  }
+
+  &::before {
+    position: absolute;
+    top: $padding;
+    bottom: $padding;
+    left: $padding;
+    width: $knob-size;
+    height: $knob-size;
+    content: "";
+    background-color: $knob-color;
+    border-radius: $knob-size;
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition-timing-function: $timing-function;
+      transition-duration: $transition-duration;
+      transition-property: width, background-color, transform;
+    }
+  }
+
+  &:focus-visible,
+  &:active {
+    box-shadow: 0 0 0 bootstrap.$btn-focus-width rgba(bootstrap.$primary, 0.5);
+    outline: 0;
+  }
+
+  &:focus-visible::before,
+  &:active::before {
+    width: $knob-size * 1.25;
+  }
+
+  &:checked {
+    background-color: $active-background-color;
+  }
+
+  &:checked::before {
+    background-color: $active-knob-color;
+    transform: translateX($width - $knob-size - $padding * 2);
+  }
+
+  &:checked:focus-visible::before,
+  &:checked:active::before {
+    transform: translateX($width - $knob-size * 1.25 - $padding * 2);
+  }
+}

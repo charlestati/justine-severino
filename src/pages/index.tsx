@@ -125,8 +125,8 @@ function IndexPage({ data }: PageProps<QueryTypes>): JSX.Element {
         <Paragraph title="Discover my projects">
           <p>
             Here’s a collection of some of my work throughout my career in
-            design. Most of them are from freelance projects as a lot of my previous
-            work contain confidential information.
+            design. Most of them are from freelance projects as a lot of my
+            previous work contain confidential information.
           </p>
         </Paragraph>
         <div className={styles.anchorButtons}>

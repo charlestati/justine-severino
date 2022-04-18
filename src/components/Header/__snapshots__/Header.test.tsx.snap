@@ -32,6 +32,25 @@ exports[`Header renders correctly 1`] = `
         >
           get in touch
         </a>
+        <div>
+          <label
+            htmlFor="theme-switcher"
+          >
+            <test-file-stub />
+          </label>
+          <input
+            aria-label="Dark mode"
+            checked={false}
+            id="theme-switcher"
+            onChange={[Function]}
+            type="checkbox"
+          />
+          <label
+            htmlFor="theme-switcher"
+          >
+            <test-file-stub />
+          </label>
+        </div>
       </div>
     </div>
   </div>

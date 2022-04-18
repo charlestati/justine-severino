@@ -97,9 +97,6 @@ function Head({
 
   return (
     <Helmet
-      bodyAttributes={{
-        class: "body",
-      }}
       defer={false}
       htmlAttributes={{
         lang,

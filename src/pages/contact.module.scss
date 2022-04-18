@@ -68,6 +68,9 @@
   background-clip: padding-box;
   border: bootstrap.$input-border-width solid bootstrap.$input-border-color;
   appearance: none;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 250ms;
+  transition-property: color, background-color;
 
   &:focus {
     color: bootstrap.$input-focus-color;
