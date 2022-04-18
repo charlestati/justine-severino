@@ -1,4 +1,5 @@
 @use "sass:math";
+@use "./variables";
 @import "./reboot";
 @import "./breeze";
 
@@ -7,8 +8,8 @@
   --input-bg: #ffffff;
 
   & .body {
-    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-    transition-duration: 250ms;
+    transition-timing-function: variables.$timing-function;
+    transition-duration: variables.$transition-duration;
     transition-property: color, background-color;
 
     &.dark {

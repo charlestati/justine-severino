@@ -7,8 +7,8 @@
 
   color: var(--bs-primary);
   background-color: var(--bs-body-bg);
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 250ms;
+  transition-timing-function: variables.$timing-function;
+  transition-duration: variables.$transition-duration;
   transition-property: background-color;
 }
 
@@ -63,8 +63,8 @@
 
   display: inline-block;
   color: var(--bs-body-color);
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 250ms;
+  transition-timing-function: variables.$timing-function;
+  transition-duration: variables.$transition-duration;
   transition-property: color;
 
   &:focus-visible {

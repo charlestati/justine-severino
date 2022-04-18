@@ -24,7 +24,7 @@
     background-color: rgba(0, 0, 0, bootstrap.$modal-backdrop-opacity);
     outline: 0;
     transition-timing-function: variables.$timing-function;
-    transition-duration: 250ms;
+    transition-duration: variables.$transition-duration;
     transition-property: visibility, opacity;
 
     &.ReactModal__Overlay--before-close {

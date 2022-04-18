@@ -10,8 +10,8 @@
   z-index: bootstrap.$zindex-sticky;
   background-color: var(--bs-body-bg);
   box-shadow: 0 0.25rem 4px rgba(0, 0, 0, 0.05);
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 250ms;
+  transition-timing-function: variables.$timing-function;
+  transition-duration: variables.$transition-duration;
   transition-property: color, background-color;
 }
 
