@@ -114,7 +114,7 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/project/houser/page-data.json",
-    "revision": "1d221544f379b548417b1c36b7218d1f"
+    "revision": "1be03aef2bb6724ab2f60de8936344e4"
   },
   {
     "url": "page-data/project/infographics/page-data.json",
