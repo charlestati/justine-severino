@@ -18,6 +18,7 @@ interface ProjectFooterProps extends React.ComponentProps<"div"> {
     | "inDesign"
     | "photoshop"
     | "premiere"
+    | "xd"
   >;
   title?: string;
   titleColor: string;
@@ -109,6 +110,17 @@ function ProjectFooter({
         placeholder="blurred"
         quality={95}
         src="./premiere.png"
+        width={200}
+      />
+    ),
+    xd: (
+      <StaticImage
+        alt="XD"
+        className={styles.createdOnIcon}
+        formats={["auto", "webp", "avif"]}
+        placeholder="blurred"
+        quality={95}
+        src="./xd.png"
         width={200}
       />
     ),
