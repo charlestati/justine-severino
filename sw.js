@@ -40,7 +40,7 @@ self.__precacheManifest = [
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "d971b2160ff40b865d8271bee48882dd"
+    "revision": "54c5e897f28f9ab74b13178c5781a45a"
   },
   {
     "url": "component---cache-caches-gatsby-plugin-offline-app-shell-js-a290275a73a258e14833.js"
@@ -71,114 +71,114 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "1eb3f1ce4e4dad0192137b5fce6890ce"
+    "revision": "50256cc04fbd37cf713aa83c39e5124c"
   },
   {
     "url": "component---src-pages-project-mdx-slug-tsx-ada5fce872d8e1ce5448.js"
   },
   {
     "url": "page-data/project/a-la-mode/page-data.json",
-    "revision": "6ada342815239c524dc7710e090cb616"
+    "revision": "2168f4f6806622e13a0da55121819fb7"
   },
   {
     "url": "page-data/project/alina-sink/page-data.json",
-    "revision": "b2570c1c6a7d14eb159c4f47f9685e34"
+    "revision": "30c738cb6bdbbec610ff20d99939d2b1"
   },
   {
     "url": "page-data/project/bm-china/page-data.json",
-    "revision": "8a950e960f79bb3a9890644267bd6228"
+    "revision": "4db802904aa5290eb54fd6589be069ce"
   },
   {
     "url": "page-data/project/bm-japan/page-data.json",
-    "revision": "4bb23a377ec7888e615b632cd8b9d9ce"
+    "revision": "5130748c8db61a6a0627e69cb6f37a77"
   },
   {
     "url": "page-data/project/bousier-toilet/page-data.json",
-    "revision": "e1823424993be13a86136612b84ef4e0"
+    "revision": "e9cd0d95b9772d8b56c8dd74f94c60ad"
   },
   {
     "url": "page-data/project/celeste/page-data.json",
-    "revision": "169fdf41b48140b4cbc50ea0813d7509"
+    "revision": "533abef8511c6fe056c36905c41ef822"
   },
   {
     "url": "page-data/project/china-travel-books/page-data.json",
-    "revision": "982776a3ea73023544ff9d097002f4b2"
+    "revision": "bd6fa20bfe900b6efe2b5723f1494ed6"
   },
   {
     "url": "page-data/project/designville/page-data.json",
-    "revision": "4d342bcdb17b9469044dfe90045d9f39"
+    "revision": "b554f41d2306c92c22495ae3c20e72ec"
   },
   {
     "url": "page-data/project/epiphany/page-data.json",
-    "revision": "d6f2a6c2024b2a51e84a2d56c100b891"
+    "revision": "64600eb985ad3d891a873b2b7988d0ea"
   },
   {
     "url": "page-data/project/houser/page-data.json",
-    "revision": "1be03aef2bb6724ab2f60de8936344e4"
+    "revision": "cb065ff8fe20a61366317d3be68446f2"
   },
   {
     "url": "page-data/project/infographics/page-data.json",
-    "revision": "1ca7257cb2bdff2cd0da2bac97266efe"
+    "revision": "3d161b37488f2265e8e73512982b98b1"
   },
   {
     "url": "page-data/project/kirsch/page-data.json",
-    "revision": "65e427be372f01be991e55defb0bfa98"
+    "revision": "51643b1a13a10d62b9d47b8cb5f58bbe"
   },
   {
     "url": "page-data/project/komi/page-data.json",
-    "revision": "3e608513667209262065a517e39bbef6"
+    "revision": "5e1ca835b40d35c358e7384138127b3f"
   },
   {
     "url": "page-data/project/lollipop/page-data.json",
-    "revision": "18cbfe82454ed29bf7c6888f87de8f7c"
+    "revision": "843c897ccdbc50bd450912f89732dc9d"
   },
   {
     "url": "page-data/project/lovecity/page-data.json",
-    "revision": "1ba2eb79a6712bccd41a5697b92d106c"
+    "revision": "0a2414f0f4813c42c9945d7683da121e"
   },
   {
     "url": "page-data/project/mayari/page-data.json",
-    "revision": "36bb1b0b0ea3c03e6c8008b9b5b4e00b"
+    "revision": "f51ecbf73dde5480a7e9e7bfacccf6e8"
   },
   {
     "url": "page-data/project/mbd-graphics/page-data.json",
-    "revision": "32b8fcbd0a188beadf6de4d0f75f96d1"
+    "revision": "4517338ea21af1038c03f4ef9d5d87a4"
   },
   {
     "url": "page-data/project/mbd-social-media/page-data.json",
-    "revision": "ee57664dd61ed06397f74dbf3c386328"
+    "revision": "51add4158dcf29e60c6c17db06aa68ca"
   },
   {
     "url": "page-data/project/ms-in-manila/page-data.json",
-    "revision": "600f84aa6d7e8bd39862fbbb0217aee0"
+    "revision": "75509cafc1b27779d082c33cf41a36e8"
   },
   {
     "url": "page-data/project/nations-kitchen/page-data.json",
-    "revision": "6011db819ac619cbd8be65e9ecfe7312"
+    "revision": "4763663c45b53d369cca30097b59d77a"
   },
   {
     "url": "page-data/project/nautika/page-data.json",
-    "revision": "b71f407f0382b568fbc6b2373f16939f"
+    "revision": "8fd6f8f40dba4a8027bd7c49a95882e2"
   },
   {
     "url": "page-data/project/slim-body-center/page-data.json",
-    "revision": "51b378203fc4c3258c9e2ada2e40ae57"
+    "revision": "af6c951630d0e793ba6c2818cbee752b"
   },
   {
     "url": "page-data/project/the-empathic-generation/page-data.json",
-    "revision": "4ac188a3315f852a5ab6abf6dff05875"
+    "revision": "4e0f512c921089f4f620f785d8e30343"
   },
   {
     "url": "page-data/project/the-genuine-strap/page-data.json",
-    "revision": "aa930f8c7642cb15b35ff8e648a6eeea"
+    "revision": "8767acec7e8a7b7ccc064b1b1c1a829a"
   },
   {
     "url": "page-data/project/winter-menu/page-data.json",
-    "revision": "dd2b921fa10da43fbbde0b7d95b48cc0"
+    "revision": "fa558b69f04887df0e0732e37630ac9f"
   },
   {
     "url": "page-data/project/wp-malaysia/page-data.json",
-    "revision": "e8dfa8c35d9aea3b75e7e74bbb586012"
+    "revision": "c14ff02b53596b95bdd12c9bbedb84da"
   },
   {
     "url": "manifest.webmanifest",
