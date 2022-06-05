@@ -40,7 +40,7 @@ self.__precacheManifest = [
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "54c5e897f28f9ab74b13178c5781a45a"
+    "revision": "d971b2160ff40b865d8271bee48882dd"
   },
   {
     "url": "component---cache-caches-gatsby-plugin-offline-app-shell-js-a290275a73a258e14833.js"
@@ -71,7 +71,7 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "50256cc04fbd37cf713aa83c39e5124c"
+    "revision": "1eb3f1ce4e4dad0192137b5fce6890ce"
   },
   {
     "url": "component---src-pages-project-mdx-slug-tsx-ada5fce872d8e1ce5448.js"
