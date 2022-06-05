@@ -27,7 +27,7 @@ workbox.core.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-98c6fdcf66e8a202d829.js"
+    "url": "webpack-runtime-c00e703d09df72a183f2.js"
   },
   {
     "url": "styles.8e3afb04aa8ecf5252c6.css"
@@ -36,11 +36,11 @@ self.__precacheManifest = [
     "url": "framework-49078ba86a3c9544f26b.js"
   },
   {
-    "url": "app-cebf1ad3a5377a1f2eac.js"
+    "url": "app-dd2d81250b3e5e59ab60.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "d971b2160ff40b865d8271bee48882dd"
+    "revision": "dad900e73be274ab1dea4a7bf6e3a258"
   },
   {
     "url": "component---cache-caches-gatsby-plugin-offline-app-shell-js-a290275a73a258e14833.js"
@@ -52,7 +52,7 @@ self.__precacheManifest = [
     "url": "890e7da58899369d01433cdf4a4c946644fa47cb-ff2bd0e3fb2dfe1a5c7e.js"
   },
   {
-    "url": "73073bc99da4d556285edb0c5d5cfc1caf505598-94c0817374ce39ccf09a.js"
+    "url": "73073bc99da4d556285edb0c5d5cfc1caf505598-289c0d7ed10d11bbf8c0.js"
   },
   {
     "url": "component---src-pages-contact-tsx-234f0d8aa0164b007f98.js"
@@ -71,114 +71,114 @@ self.__precacheManifest = [
   },
   {
     "url": "page-data/app-data.json",
-    "revision": "1eb3f1ce4e4dad0192137b5fce6890ce"
+    "revision": "8026ff0230b7a58d5bff28bfdedbab50"
   },
   {
     "url": "component---src-pages-project-mdx-slug-tsx-ada5fce872d8e1ce5448.js"
   },
   {
     "url": "page-data/project/a-la-mode/page-data.json",
-    "revision": "2168f4f6806622e13a0da55121819fb7"
+    "revision": "1321496c743d9e2dff9acd90cfeca9b2"
   },
   {
     "url": "page-data/project/alina-sink/page-data.json",
-    "revision": "30c738cb6bdbbec610ff20d99939d2b1"
+    "revision": "170755b2dc0be738d837e6ee3928f0b7"
   },
   {
     "url": "page-data/project/bm-china/page-data.json",
-    "revision": "4db802904aa5290eb54fd6589be069ce"
+    "revision": "eb85f4d675869a2a76929b888f468910"
   },
   {
     "url": "page-data/project/bm-japan/page-data.json",
-    "revision": "5130748c8db61a6a0627e69cb6f37a77"
+    "revision": "3f1708f3d2001c24f58897e872c7f658"
   },
   {
     "url": "page-data/project/bousier-toilet/page-data.json",
-    "revision": "e9cd0d95b9772d8b56c8dd74f94c60ad"
+    "revision": "bc6572eafe68d1be7b16abae7fe54dda"
   },
   {
     "url": "page-data/project/celeste/page-data.json",
-    "revision": "533abef8511c6fe056c36905c41ef822"
+    "revision": "0c9eb7df34a1f24e7bfb49c9429351b0"
   },
   {
     "url": "page-data/project/china-travel-books/page-data.json",
-    "revision": "bd6fa20bfe900b6efe2b5723f1494ed6"
+    "revision": "805a2c87c964ba2cfaa0fb11f18b00f1"
   },
   {
     "url": "page-data/project/designville/page-data.json",
-    "revision": "b554f41d2306c92c22495ae3c20e72ec"
+    "revision": "07ab27e9335356abaec9747b9c2c85a9"
   },
   {
     "url": "page-data/project/epiphany/page-data.json",
-    "revision": "64600eb985ad3d891a873b2b7988d0ea"
+    "revision": "4272afd1cf4906c43864c431d8e8b785"
   },
   {
     "url": "page-data/project/houser/page-data.json",
-    "revision": "cb065ff8fe20a61366317d3be68446f2"
+    "revision": "fcd1556959fd64ba076e92c017ed2e15"
   },
   {
     "url": "page-data/project/infographics/page-data.json",
-    "revision": "3d161b37488f2265e8e73512982b98b1"
+    "revision": "3bc2c6a24df3514a621b94574e207048"
   },
   {
     "url": "page-data/project/kirsch/page-data.json",
-    "revision": "51643b1a13a10d62b9d47b8cb5f58bbe"
+    "revision": "31961dbafe0e6dd779e57699607255f3"
   },
   {
     "url": "page-data/project/komi/page-data.json",
-    "revision": "5e1ca835b40d35c358e7384138127b3f"
+    "revision": "e253fb0ddb8c20d78b5913854ab0041c"
   },
   {
     "url": "page-data/project/lollipop/page-data.json",
-    "revision": "843c897ccdbc50bd450912f89732dc9d"
+    "revision": "a5b0c8a181ce4be9b8d4724020c9eeac"
   },
   {
     "url": "page-data/project/lovecity/page-data.json",
-    "revision": "0a2414f0f4813c42c9945d7683da121e"
+    "revision": "6b40a629d50374c18c70a6d3d8b14534"
   },
   {
     "url": "page-data/project/mayari/page-data.json",
-    "revision": "f51ecbf73dde5480a7e9e7bfacccf6e8"
+    "revision": "dc21f7fd70e5e9eb7838893144a2589b"
   },
   {
     "url": "page-data/project/mbd-graphics/page-data.json",
-    "revision": "4517338ea21af1038c03f4ef9d5d87a4"
+    "revision": "c1a7f857defa403508e963d3b334e46a"
   },
   {
     "url": "page-data/project/mbd-social-media/page-data.json",
-    "revision": "51add4158dcf29e60c6c17db06aa68ca"
+    "revision": "54591bd51eb33169deb5b07dbd7d3fd3"
   },
   {
     "url": "page-data/project/ms-in-manila/page-data.json",
-    "revision": "75509cafc1b27779d082c33cf41a36e8"
+    "revision": "d97977fcb297204999ac11426974d351"
   },
   {
     "url": "page-data/project/nations-kitchen/page-data.json",
-    "revision": "4763663c45b53d369cca30097b59d77a"
+    "revision": "11c67f96edd83dc396603fd7ac8dd8a6"
   },
   {
     "url": "page-data/project/nautika/page-data.json",
-    "revision": "8fd6f8f40dba4a8027bd7c49a95882e2"
+    "revision": "37b0325038a516e3106b5e16d1d9d193"
   },
   {
     "url": "page-data/project/slim-body-center/page-data.json",
-    "revision": "af6c951630d0e793ba6c2818cbee752b"
+    "revision": "ae5992722d29bf37633c9fb936c9a928"
   },
   {
     "url": "page-data/project/the-empathic-generation/page-data.json",
-    "revision": "4e0f512c921089f4f620f785d8e30343"
+    "revision": "a55673287c4fe073b99e2177d7b830fb"
   },
   {
     "url": "page-data/project/the-genuine-strap/page-data.json",
-    "revision": "8767acec7e8a7b7ccc064b1b1c1a829a"
+    "revision": "5262faf5f10539e8b653ebfd87a0617a"
   },
   {
     "url": "page-data/project/winter-menu/page-data.json",
-    "revision": "fa558b69f04887df0e0732e37630ac9f"
+    "revision": "1943c258131b7f16439785f1db4038b5"
   },
   {
     "url": "page-data/project/wp-malaysia/page-data.json",
-    "revision": "c14ff02b53596b95bdd12c9bbedb84da"
+    "revision": "b77f0974d5c0f9ce36479f3249354f34"
   },
   {
     "url": "manifest.webmanifest",
@@ -292,7 +292,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/app-cebf1ad3a5377a1f2eac.js`))) {
+  if (!resources || !(await caches.match(`/app-dd2d81250b3e5e59ab60.js`))) {
     return await fetch(event.request)
   }
 
