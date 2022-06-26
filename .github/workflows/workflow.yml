@@ -27,8 +27,8 @@ jobs:
           key: ${{ runner.os }}-gatsby
       - name: Install and Build 🔧
         run: |
-          npm ci
-          (cd plugins/gatsby-plugin-modal-routing/ && npm ci)
+          npm ci --legacy-peer-deps
+          (cd plugins/gatsby-plugin-modal-routing/ && npm ci --legacy-peer-deps)
           npm run build
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4.2.5
